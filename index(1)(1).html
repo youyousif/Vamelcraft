@@ -2543,7 +2543,7 @@ const Player = {
     if (p.dead) return;
     const k = Input.keys, controls = (Input.locked || Input.touchActive) && !Screens.isOpen() && !Game.paused;
     // Mouse look
-    if (Input.locked && !Screens.isOpen()) {
+    if ((Input.locked || Input.touchActive) && !Screens.isOpen()) {
       const [mx, my] = Input.consumeMouse();
       p.yaw -= mx * this.SENS; p.pitch = clamp(p.pitch - my * this.SENS, -Math.PI / 2 + 0.01, Math.PI / 2 - 0.01);
     } else Input.consumeMouse();
