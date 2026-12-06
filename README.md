@@ -1,9 +1,9 @@
-# VoxelCraft V13.9.0 · Item Presentation
+#GGMaxCraft 1.0 · Item Presentation
 
 VoxelCraft 是一个直接运行在浏览器中的开放世界体素沙盒游戏。电脑、手机、平板和安装后的 PWA 使用同一份客户端、同一套世界格式与协议 v3 权威联机服务器。
 
-- 在线游戏：<https://yyh-0428.github.io/voxelcraft/>
-- 项目仓库：<https://github.com/yyh-0428/voxelcraft>
+- 在线游戏：<https://yyh-0428.github.io/GGMaxCraft/>
+- 项目仓库：<https://github.com/yyh-0428/GGMaxCraft>
 
 ## V13.9.0 重点
 
@@ -72,7 +72,7 @@ voxelcraft-v13-9-0-shell
 GitHub Pages 只能托管静态网页，不能运行 `server.js`。多人联机必须使用独立部署的 Node.js WebSocket 权威服务器：
 
 ```text
-GitHub Pages 客户端 ── wss:// ── VoxelCraft 权威服务器
+GitHub Pages 客户端 ── wss:// ──GGMMaxCraft 权威服务器
 ```
 
 V13.9 继续使用协议 v3。V13.9 服务器接受 V13.8.x–V13.9.x 客户端，但正式发布仍建议网页和服务器一起更新。
@@ -131,7 +131,7 @@ V13.9 继续使用协议 v3。V13.9 服务器接受 V13.8.x–V13.9.x 客户端�
 
 ## 问题反馈
 
-请在 <https://github.com/yyh-0428/voxelcraft/issues> 提交：设备、系统、浏览器版本、游戏版本、单机/联机、复现步骤、截图或录屏，以及控制台错误。
+请在 <https://github.com/yyh-0428/GGMaxCraft/issues> 提交：设备、系统、浏览器版本、游戏版本、单机/联机、复现步骤、截图或录屏，以及控制台错误。
 
 ## 许可证
 
